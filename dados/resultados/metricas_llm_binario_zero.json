@@ -1,0 +1,47 @@
+{
+  "alvo": "binario",
+  "modo": "zero",
+  "modelo": "qwen2.5:7b-instruct",
+  "n": 150,
+  "n_validos": 150,
+  "invalidos": 0,
+  "f1_macro_agregado": 0.6404230317273796,
+  "f1_macro_por_fold": [
+    0.6703296703296704,
+    0.55,
+    0.7222222222222222,
+    0.5927601809954751,
+    0.6527777777777778
+  ],
+  "f1_macro_media": 0.6376179702650291,
+  "f1_macro_desvio": 0.06735518633649172,
+  "acuracia": 0.66,
+  "mcc": 0.35225962295163626,
+  "relatorio": {
+    "in": {
+      "precision": 0.7804878048780488,
+      "recall": 0.43243243243243246,
+      "f1-score": 0.5565217391304348,
+      "support": 74.0
+    },
+    "ofs": {
+      "precision": 0.6146788990825688,
+      "recall": 0.881578947368421,
+      "f1-score": 0.7243243243243244,
+      "support": 76.0
+    },
+    "accuracy": 0.66,
+    "macro avg": {
+      "precision": 0.6975833519803087,
+      "recall": 0.6570056899004267,
+      "f1-score": 0.6404230317273796,
+      "support": 150.0
+    },
+    "weighted avg": {
+      "precision": 0.6964779592750056,
+      "recall": 0.66,
+      "f1-score": 0.6415417156286722,
+      "support": 150.0
+    }
+  }
+}

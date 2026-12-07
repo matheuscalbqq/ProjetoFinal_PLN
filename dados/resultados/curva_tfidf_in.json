@@ -1,0 +1,14 @@
+{
+  "classe": "in",
+  "rotulos": [
+    "in",
+    "ofs"
+  ],
+  "janela": 5,
+  "condicionamento": 2.6177574308848914,
+  "periodos_fora_do_simplex": 0,
+  "ic_medio_cc_pp": 2.5729950631991256,
+  "ic_medio_acc_pp": 6.741070240714407,
+  "pred": "dados/resultados/pred_corpus_tfidf_binario.csv",
+  "confusao": "dados/resultados/confusao_tfidf_binario.csv"
+}

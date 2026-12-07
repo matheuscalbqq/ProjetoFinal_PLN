@@ -1,0 +1,5 @@
+,pred_comp,pred_exp,pred_ofs,pred_out
+real_comp,3,1,0,1
+real_exp,0,23,23,2
+real_ofs,2,11,62,1
+real_out,1,8,9,3

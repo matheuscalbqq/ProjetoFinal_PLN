@@ -1,0 +1,14 @@
+{
+  "classe": "in",
+  "rotulos": [
+    "in",
+    "ofs"
+  ],
+  "janela": 5,
+  "condicionamento": 3.883550192029698,
+  "periodos_fora_do_simplex": 1,
+  "ic_medio_cc_pp": 34.92681996953736,
+  "ic_medio_acc_pp": 76.24803017403998,
+  "pred": "dados\\resultados\\pred_llm_binario_zero.csv",
+  "confusao": "dados\\resultados\\confusao_llm_binario_zero.csv"
+}
